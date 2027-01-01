@@ -30,6 +30,8 @@ def chat(request:ChatRequest):
         
     }
  
+ #This is a simple chat endpoint that takes a message and returns an answer.
+
 
 @app.get("/")
 def root():
